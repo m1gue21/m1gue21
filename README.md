@@ -1,6 +1,6 @@
 # Hey, I'm Miguel 👋
 
-**Software Engineer · Fullstack Developer · Shopify · AI-Powered Applications**
+**Software Engineer · Fullstack Developer · Cibersecurity · AI-Powered Applications**
 
 I build scalable web applications, mobile solutions, e-commerce platforms, and AI-driven systems for startups and growing businesses. I enjoy understanding real business problems and turning them into clean, maintainable software.
 
