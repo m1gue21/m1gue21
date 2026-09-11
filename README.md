@@ -1,4 +1,4 @@
-# Hey, I'm Miguel Gallego 👋
+# Hey, I'm Miguel Angel Gallego 👋
 
 **Software Engineer · Fullstack Developer · Cibersecurity · AI-Powered Applications**
 
